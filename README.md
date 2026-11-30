@@ -4,7 +4,7 @@ A collection of notebooks and projects completed while developing my data scienc
 
 ## Structure
 
-### Kaggle
+### Categories
 
 - `Personal_Interest_Notebooks/` - Projects based on topics I find interesting and want to explore further.
 - `Finance_Notebooks/` - Finance, banking, investing, risk, and quantitative analysis projects.
